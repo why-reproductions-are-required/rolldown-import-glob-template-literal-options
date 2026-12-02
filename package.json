@@ -1,0 +1,14 @@
+{
+  "name": "rolldown-import-glob-template-literal-options",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "repro": "node repro.mjs"
+  },
+  "devDependencies": {
+    "vite": "8.4.1"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}
